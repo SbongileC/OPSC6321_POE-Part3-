@@ -1,0 +1,6 @@
+<resources>
+    <string name="default_web_client_id">787310916424-4n8mgvlfjvk6elbgab6kcmi7e6iono8l.apps.googleusercontent.com</string>
+    <string name="app_name">Dripify</string>
+    <string name="select_language">Select Language</string>
+    <string name="go_to_cart">Go to Cart</string>
+</resources>

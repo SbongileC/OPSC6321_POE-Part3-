@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Dripify</string>
+
+    <string name="default_web_client_id">
+        787310916424-4n8mgvlfjvk6elbgab6kcmi7e6iono8l.apps.googleusercontent.com
+    </string>
+
+    <string-array name="color_options">
+        <item>Black</item>
+        <item>White</item>
+        <item>Red</item>
+        <item>Blue</item>
+        <item>Green</item>
+    </string-array>
+
+    <string-array name="size_options">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+        <item>XL</item>
+    </string-array>
+
+    <string-array name="language_options">
+        <item>English</item>
+        <item>isiZulu</item>
+        <item>isiXhosa</item>
+    </string-array>
+
+    <string name="select_language">Select Language</string>
+    <string name="go_to_cart">Go to Cart</string>
+</resources>
